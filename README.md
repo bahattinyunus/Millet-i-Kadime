@@ -82,3 +82,7 @@ Bu proje, o köklerin derinliğini ve sağlamlığını bilimsel bir merakla anl
 
 ---
 **Lisans:** Bu çalışma, bilginin kolektif büyümesi amacıyla Creative Commons Atıf 4.0 Uluslararası Lisansı ile korunmaktadır.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
